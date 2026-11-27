@@ -17,6 +17,8 @@ Semua ide konten lewat sini, supaya tidak hilang di chat.
 | # | Ide | Status |
 |---|-----|--------|
 | 001 | How to Learn Anything 10x Faster | Selesai (v2 publish-ready, lihat file ide) |
+| 002 | Why You Forget Everything You Read | Selesai (9m10s + Short 30 detik, lihat file ide) |
+| 003 | Why You Procrastinate (It's Not Laziness) | Selesai (potongan 85 detik, film Lemo pertama, lihat file ide) |
 
 ## Atribusi
 
